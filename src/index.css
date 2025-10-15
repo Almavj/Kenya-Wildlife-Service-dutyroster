@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global font size settings */
+html {
+  font-size: 16px; /* Base font size for body text */
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #f5f5dc 0%, #e8e8d0 25%, #d4d4aa 50%, #8fbc8f 75%, #2d5016 100%);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-size: 16px; /* Body text */
+}
+
+/* Heading font sizes */
+h1 { font-size: 2rem; } /* 32px */
+h2 { font-size: 1.75rem; } /* 28px */
+h3 { font-size: 1.5rem; } /* 24px */
+h4 { font-size: 1.25rem; } /* 20px */
+h5 { font-size: 1.125rem; } /* 18px */
+h6 { font-size: 1rem; } /* 16px */
+
+/* Button and input font sizes */
+button {
+  font-size: 1rem !important; /* 16px */
+  padding: 0.75rem 1.5rem !important;
+}
+
+input, select, textarea {
+  font-size: 1rem !important; /* 16px */
+  padding: 0.75rem 1rem !important;
+}
+
+/* Table font sizes */
+table th, table td {
+  font-size: 1rem !important; /* 16px */
+  padding: 1rem 1.5rem !important;
+}
+
+/* Card enhanced styles */
+.card-enhanced {
+  padding: 2rem !important;
+  font-size: 1rem !important; /* 16px */
+}
+
+/* Full screen container */
+.min-h-screen {
+  min-height: 100vh;
+  width: 100vw;
+}
+
+/* Print styles with elephant watermark */
+@media print {
+  body {
+    background: white !important;
+    position: relative;
+  }
+  
+  .print-watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 200px;
+    color: rgba(45, 80, 22, 0.1);
+    z-index: -1;
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  .print-content {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* Custom utility classes for consistent font sizes */
+.text-xs { font-size: 0.75rem; } /* 12px */
+.text-sm { font-size: 0.875rem; } /* 14px */
+.text-base { font-size: 1rem; } /* 16px - body text */
+.text-lg { font-size: 1.125rem; } /* 18px */
+.text-xl { font-size: 1.25rem; } /* 20px */
+.text-2xl { font-size: 1.5rem; } /* 24px - H3 */
+.text-3xl { font-size: 1.875rem; } /* 30px */
+.text-4xl { font-size: 2.25rem; } /* 36px */
+.text-5xl { font-size: 3rem; } /* 48px */
+
+/* Navigation specific styles */
+.nav-text {
+  font-size: 1rem; /* 16px */
+}
+
+/* Dashboard specific styles */
+.dashboard-title {
+  font-size: 2.5rem; /* 40px */
+}
+
+.dashboard-subtitle {
+  font-size: 1.25rem; /* 20px */
+}
+
+.stat-number {
+  font-size: 2.5rem; /* 40px */
+}
+
+.stat-label {
+  font-size: 1rem; /* 16px */
+}
+
+/* Form labels */
+label {
+  font-size: 1rem; /* 16px */
+}
+
+/* Modal titles */
+.modal-title {
+  font-size: 1.5rem; /* 24px */
+}
+
+/* Status badges */
+.status-badge {
+  font-size: 0.875rem; /* 14px */
+}
